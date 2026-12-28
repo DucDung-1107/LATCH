@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+# downloaded data, checkpoints and saved rankings
+/data/
+/runs/
+*.pt
+*.tsv
+*.jsonl
+*.jsonl.gz
